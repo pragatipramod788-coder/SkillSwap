@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillSwap Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top navbar-glass">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="dashboard.html">
+                <i class="fas fa-repeat text-primary me-2"></i>Skill<span class="text-gradient">Swap</span>
+            </a>
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 fw-medium">
+                    <li class="nav-item"><a class="nav-link active text-primary" href="dashboard.html">Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted" href="#suggestions-grid">Find Matches</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted" href="chat.html">Messages <span class="badge bg-danger rounded-pill ms-1">2</span></a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3 mt-2 mt-lg-0">
+                    <a href="#" class="text-secondary fs-5 position-relative"><i class="fas fa-bell"></i><span class="position-absolute top-0 start-100 translate-middle p-1 bg-danger border border-light rounded-circle"></span></a>
+                    <div class="dropdown">
+                        <a href="#" class="d-flex align-items-center text-decoration-none dropdown-toggle" data-bs-toggle="dropdown">
+                            <img src="https://ui-avatars.com/api/?name=Alex&background=random&color=fff" class="rounded-circle shadow-sm" width="36" height="36" alt="Profile">
+                            <span class="ms-2 fw-semibold text-dark">Alex</span>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end border-0 shadow mt-2" style="border-radius: 1rem;">
+                            <li><a class="dropdown-item py-2" href="#"><i class="fas fa-user fa-fw text-muted me-2"></i>Profile</a></li>
+                            <li><a class="dropdown-item py-2" href="#"><i class="fas fa-cog fa-fw text-muted me-2"></i>Settings</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item py-2 text-danger" href="index.html"><i class="fas fa-sign-out-alt fa-fw me-2"></i>Logout</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container pt-5 mt-5 pb-5">
+        
+        <!-- Welcome Banner -->
+        <div class="welcome-banner mb-5 position-relative overflow-hidden">
+            <div class="position-relative z-2">
+                <h2 class="fw-bold mb-2">Welcome back, Alex! 👋</h2>
+                <p class="mb-4 text-white text-opacity-75 fs-5">You have 2 pending match requests.</p>
+                
+                <div class="row g-3">
+                    <div class="col-6 col-md-3">
+                        <div class="glass-card p-3 text-center text-white border-0 bg-white bg-opacity-25 h-100 shadow-none" style="backdrop-filter: blur(5px);">
+                            <div class="fs-2 fw-bold">12</div>
+                            <div class="small fw-semibold text-uppercase" style="letter-spacing:1px;">Matches</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="glass-card p-3 text-center text-white border-0 bg-white bg-opacity-25 h-100 shadow-none" style="backdrop-filter: blur(5px);">
+                            <div class="fs-2 fw-bold">5</div>
+                            <div class="small fw-semibold text-uppercase" style="letter-spacing:1px;">Sessions</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="glass-card p-3 text-center text-white border-0 bg-white bg-opacity-25 h-100 shadow-none" style="backdrop-filter: blur(5px);">
+                            <div class="fs-2 fw-bold">2</div>
+                            <div class="small fw-semibold text-uppercase" style="letter-spacing:1px;">Skills</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="glass-card p-3 text-center text-white border-0 bg-white bg-opacity-25 h-100 shadow-none d-flex flex-column justify-content-center" style="backdrop-filter: blur(5px);">
+                            <div class="fs-2 fw-bold d-flex align-items-center justify-content-center gap-1">4.9<i class="fas fa-star text-warning fs-5"></i></div>
+                            <div class="small fw-semibold text-uppercase" style="letter-spacing:1px;">Rating</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Decorative circle -->
+            <div class="position-absolute rounded-circle bg-white bg-opacity-10" style="width: 400px; height: 400px; top: -150px; right: -100px; z-index: 1;"></div>
+        </div>
+
+        <div class="row g-4">
+            
+            <!-- Left Column -->
+            <div class="col-lg-4 order-2 order-lg-1">
+                
+                <!-- Profile Trust -->
+                <div class="glass-card p-4 mb-4 border-0">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <h5 class="fw-bold mb-0">Profile Trust</h5>
+                        <span class="badge bg-success bg-opacity-10 text-success rounded-pill px-3 py-2 border border-success border-opacity-25"><i class="fas fa-check-circle me-1"></i> Verified</span>
+                    </div>
+                    <div class="mb-2 d-flex justify-content-between small fw-medium">
+                        <span>Profile Strength</span>
+                        <span class="text-primary">85%</span>
+                    </div>
+                    <div class="progress mb-3" style="height: 8px; border-radius: 4px;">
+                        <div class="progress-bar progress-bar-animated bg-primary" role="progressbar" style="width: 85%"></div>
+                    </div>
+                    <div class="d-flex align-items-center text-warning fs-5 mb-1">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        <span class="text-dark fs-6 ms-2 fw-bold">4.9 / 5.0</span>
+                    </div>
+                    <p class="text-muted small mb-0 fw-medium">Based on 5 completed sessions</p>
+                </div>
+
+                <!-- My Skills -->
+                <div class="glass-card p-4 mb-4 border-0">
+                    <div class="d-flex align-items-center justify-content-between mb-4">
+                        <h5 class="fw-bold mb-0">My Skills</h5>
+                        <button class="btn btn-sm btn-outline-primary rounded-circle" style="width:32px;height:32px;padding:0;"><i class="fas fa-plus"></i></button>
+                    </div>
+                    
+                    <h6 class="text-muted small fw-bold text-uppercase mb-2">I Can Teach <i class="fas fa-graduation-cap ms-1 text-primary"></i></h6>
+                    <div class="d-flex flex-wrap gap-2 mb-4">
+                        <span class="badge bg-primary bg-opacity-10 text-primary p-2 border border-primary-subtle rounded-pill">Python</span>
+                        <span class="badge bg-primary bg-opacity-10 text-primary p-2 border border-primary-subtle rounded-pill">UI/UX Design</span>
+                    </div>
+
+                    <h6 class="text-muted small fw-bold text-uppercase mb-2">I Want To Learn <i class="fas fa-book-open ms-1 text-secondary"></i></h6>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge bg-secondary bg-opacity-10 text-secondary p-2 border border-secondary-subtle rounded-pill">Guitar</span>
+                        <span class="badge bg-secondary bg-opacity-10 text-secondary p-2 border border-secondary-subtle rounded-pill">React</span>
+                    </div>
+                </div>
+
+                <!-- Active Exchanges -->
+                <div class="glass-card p-4 border-0">
+                    <h5 class="fw-bold mb-3">Active Exchanges</h5>
+                    <div class="border rounded-4 p-3 mb-0 bg-white shadow-sm transition-all" style="cursor:pointer;" onmouseover="this.classList.add('shadow')" onmouseout="this.classList.remove('shadow')">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <div class="d-flex align-items-center">
+                                <img src="https://i.pravatar.cc/150?u=1" class="rounded-circle me-2 border" width="35" height="35">
+                                <span class="fw-bold">Alice W.</span>
+                            </div>
+                            <span class="badge bg-primary bg-opacity-10 text-primary border border-primary-subtle rounded-pill">Today, 5 PM</span>
+                        </div>
+                        <p class="small mb-3 fw-semibold text-dark p-2 bg-light rounded-3 text-center"><i class="fas fa-exchange-alt text-muted me-2"></i>Python &nbsp;↔&nbsp; Guitar</p>
+                        <div class="progress mb-3" style="height: 6px; border-radius:3px;">
+                            <div class="progress-bar progress-bar-animated bg-success" role="progressbar" style="width: 50%"></div>
+                        </div>
+                        <div class="mt-2">
+                            <button class="btn btn-primary-gradient w-100 rounded-pill fw-semibold"><i class="fas fa-video me-2"></i>Join Call</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Right Column -->
+            <div class="col-lg-8 order-1 order-lg-2">
+                
+                <div class="d-flex flex-wrap align-items-center justify-content-between mb-4">
+                    <h4 class="fw-bold mb-0">Match Suggestions</h4>
+                    <a href="#suggestions-grid" class="text-decoration-none text-primary fw-semibold mt-2 mt-sm-0">View All Matches <i class="fas fa-arrow-right ms-1"></i></a>
+                </div>
+
+                <!-- Match Grid (Generated by JS) -->
+                <div class="row g-4" id="suggestions-grid">
+                    <!-- Skeleton loading cards -->
+                    <div class="col-md-6 col-lg-6">
+                        <div class="glass-card card h-100 border-0 p-3">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="skeleton rounded-circle me-3" style="width: 60px; height: 60px;"></div>
+                                <div class="w-100">
+                                    <div class="skeleton mb-2" style="height: 20px; width: 60%;"></div>
+                                    <div class="skeleton" style="height: 15px; width: 40%;"></div>
+                                </div>
+                            </div>
+                            <div class="skeleton mb-2" style="height: 15px; width: 100%;"></div>
+                            <div class="skeleton mb-4" style="height: 15px; width: 80%;"></div>
+                            <div class="skeleton mt-auto" style="height: 35px; width: 100%; border-radius: 20px;"></div>
+                        </div>
+                    </div>
+                     <div class="col-md-6 col-lg-6">
+                        <div class="glass-card card h-100 border-0 p-3">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="skeleton rounded-circle me-3" style="width: 60px; height: 60px;"></div>
+                                <div class="w-100">
+                                    <div class="skeleton mb-2" style="height: 20px; width: 60%;"></div>
+                                    <div class="skeleton" style="height: 15px; width: 40%;"></div>
+                                </div>
+                            </div>
+                            <div class="skeleton mb-2" style="height: 15px; width: 100%;"></div>
+                            <div class="skeleton mb-4" style="height: 15px; width: 80%;"></div>
+                            <div class="skeleton mt-auto" style="height: 35px; width: 100%; border-radius: 20px;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <h4 class="fw-bold mb-4 mt-5">Recent Activity</h4>
+                <div class="glass-card p-0 overflow-hidden border-0">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item p-3 p-md-4 border-light bg-transparent hover-bg-light transition-all cursor-pointer">
+                            <div class="d-flex align-items-center">
+                                <div class="bg-primary bg-opacity-10 text-primary rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 48px; height: 48px;">
+                                    <i class="fas fa-handshake fs-5"></i>
+                                </div>
+                                <div class="flex-grow-1">
+                                    <h6 class="mb-1 fw-bold text-dark">You matched with Charlie Kim</h6>
+                                    <small class="text-muted fw-medium"><i class="far fa-clock me-1"></i>2 hours ago</small>
+                                </div>
+                                <button class="btn btn-sm btn-light rounded-circle shadow-sm" style="width:32px;height:32px;"><i class="fas fa-chevron-right text-muted"></i></button>
+                            </div>
+                        </li>
+                        <li class="list-group-item p-3 p-md-4 border-light bg-transparent hover-bg-light transition-all cursor-pointer">
+                            <div class="d-flex align-items-center">
+                                <div class="bg-success bg-opacity-10 text-success rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 48px; height: 48px;">
+                                    <i class="fas fa-check-circle fs-5"></i>
+                                </div>
+                                <div class="flex-grow-1">
+                                    <h6 class="mb-1 fw-bold text-dark">Session completed with Bob</h6>
+                                    <small class="text-muted fw-medium"><i class="far fa-clock me-1"></i>Yesterday at 6:30 PM</small>
+                                </div>
+                                <button class="btn btn-sm btn-light rounded-circle shadow-sm" style="width:32px;height:32px;"><i class="fas fa-chevron-right text-muted"></i></button>
+                            </div>
+                        </li>
+                        <li class="list-group-item p-3 p-md-4 border-light bg-transparent hover-bg-light transition-all cursor-pointer">
+                            <div class="d-flex align-items-center">
+                                <div class="bg-warning bg-opacity-10 text-warning rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 48px; height: 48px;">
+                                    <i class="fas fa-star fs-5"></i>
+                                </div>
+                                <div class="flex-grow-1">
+                                    <h6 class="mb-1 fw-bold text-dark">You received a 5-star rating!</h6>
+                                    <small class="text-muted fw-medium"><i class="far fa-clock me-1"></i>Yesterday at 7:00 PM</small>
+                                </div>
+                                <button class="btn btn-sm btn-light rounded-circle shadow-sm" style="width:32px;height:32px;"><i class="fas fa-chevron-right text-muted"></i></button>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 9999;"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

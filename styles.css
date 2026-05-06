@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create Account</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+<style>
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(120deg,#eaf3fb,#dbe9f7);
+font-family:Inter,sans-serif;
+}
+
+.card{
+width:450px;
+background:white;
+padding:40px;
+border-radius:30px;
+box-shadow:0 20px 40px rgba(0,0,0,0.15);
+text-align:center;
+}
+
+.logo{
+background:#13293D;
+width:70px;
+height:70px;
+border-radius:20px;
+display:flex;
+justify-content:center;
+align-items:center;
+margin:0 auto 15px;
+color:white;
+font-size:28px;
+}
+
+h2{
+color:#13293D;
+margin-bottom:20px;
+}
+
+.input{
+margin-bottom:15px;
+text-align:left;
+}
+
+.input input{
+width:100%;
+padding:12px;
+border-radius:25px;
+border:1px solid #cbddee;
+margin-top:5px;
+}
+
+button{
+width:100%;
+padding:14px;
+border:none;
+border-radius:30px;
+background:#13293D;
+color:white;
+font-size:16px;
+cursor:pointer;
+margin-top:10px;
+}
+
+.login-link{
+margin-top:15px;
+font-size:14px;
+}
+
+.login-link a{
+color:#2b6c9e;
+text-decoration:none;
+font-weight:600;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="logo">
+<i class="fas fa-repeat"></i>
+</div>
+
+<h2>Create SkillSwap Account</h2>
+
+<form action="onboarding.html" method="get">
+
+<div class="input">
+<label>Name</label>
+<input type="text">
+</div>
+
+<div class="input">
+<label>Email</label>
+<input type="email">
+</div>
+
+<div class="input">
+<label>Password</label>
+<input type="password">
+</div>
+
+<button>Create Account</button>
+
+</form>
+
+<div class="login-link">
+Already have account ?
+<a href="login.html">Login</a>
+</div>
+
+</div>
+
+</body>
+</html>

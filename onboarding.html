@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkillSwap Login</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(120deg,#eaf3fb,#dbe9f7);
+}
+
+/* main card */
+
+.login-card{
+width:420px;
+background:white;
+padding:40px 35px;
+border-radius:30px;
+box-shadow:0 25px 50px rgba(0,0,0,0.15);
+text-align:center;
+}
+
+/* logo */
+
+.logo{
+background:#13293D;
+width:70px;
+height:70px;
+border-radius:20px;
+display:flex;
+justify-content:center;
+align-items:center;
+margin:0 auto 15px;
+color:white;
+font-size:28px;
+}
+
+h2{
+color:#13293D;
+margin-bottom:5px;
+}
+
+.tag{
+font-size:14px;
+color:#4b6b85;
+margin-bottom:25px;
+}
+
+/* input */
+
+.input-box{
+text-align:left;
+margin-bottom:18px;
+}
+
+.input-box label{
+font-size:13px;
+font-weight:600;
+color:#23435f;
+}
+
+.input-box input{
+width:100%;
+padding:13px;
+border-radius:30px;
+border:1px solid #cbddee;
+margin-top:5px;
+outline:none;
+font-size:14px;
+}
+
+.input-box input:focus{
+border:1px solid #2c6fa3;
+}
+
+/* button */
+
+.login-btn{
+margin-top:10px;
+width:100%;
+padding:14px;
+border:none;
+border-radius:30px;
+background:#13293D;
+color:white;
+font-size:16px;
+font-weight:600;
+cursor:pointer;
+transition:.2s;
+}
+
+.login-btn:hover{
+background:#1d3f5c;
+}
+
+/* links */
+
+.extra{
+margin-top:15px;
+font-size:14px;
+color:#3f6786;
+}
+
+.extra a{
+text-decoration:none;
+color:#2b6c9e;
+font-weight:600;
+}
+
+.divider{
+margin:20px 0;
+border-top:1px dashed #c5d9eb;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="login-card">
+
+<div class="logo">
+<i class="fas fa-repeat"></i>
+</div>
+
+<h2>SkillSwap</h2>
+<div class="tag">exchange knowledge · zero money</div>
+
+<form action="dashboard.html" method="get">
+
+<div class="input-box">
+<label>Email</label>
+<input type="email" placeholder="Enter email">
+</div>
+
+<div class="input-box">
+<label>Password</label>
+<input type="password" placeholder="Enter password">
+</div>
+
+<button class="login-btn">
+<i class="fas fa-right-to-bracket"></i> Login
+</button>
+
+</form>
+
+<div class="extra">
+Forgot password ?
+</div>
+
+<div class="divider"></div>
+
+<div class="extra">
+New user ?
+<a href="signup.html">Create Account</a>
+</div>
+
+</div>
+
+</body>
+</html>
